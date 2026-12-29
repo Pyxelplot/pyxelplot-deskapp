@@ -9,20 +9,15 @@
     "beforeBuildCommand": "npm run build",
     "frontendDist": "../dist"
   },
-  "app": {
-    "windows": [
-      {
-        "title": "tauri-app",
-        "width": 800,
-        "height": 600
-      }
-    ],
-    "security": {
-      "csp": null
-    }
-  },
+ "app": {
+  "windows": [
+    { "title": "Pyxelplot", "width": 1280, "height": 800, "minWidth": 900, "minHeight": 600 }
+  ],
+  "security": { "csp": null }
+ },
   "bundle": {
     "active": true,
+    "macOS": { "signingIdentity": "-" },
     "targets": "all",
     "icon": [
       "icons/32x32.png",
