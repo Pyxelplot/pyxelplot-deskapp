@@ -3,10 +3,10 @@
   xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   IgnorableNamespaces="uap rescap">
-  <Identity Name="Pyxelplot.Desktop" Publisher="CN=Pyxelplot" Version="{VERSION}" ProcessorArchitecture="x64" />
+  <Identity Name="mgmudit.Pyxelplot" Publisher="CN=CEA828F9-4D72-4373-AB84-813D9FD0A479" Version="v1.0.0" ProcessorArchitecture="x64" />
   <Properties>
     <DisplayName>Pyxelplot</DisplayName>
-    <PublisherDisplayName>Pyxelplot</PublisherDisplayName>
+    <PublisherDisplayName>mgmudit</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
   <Dependencies>

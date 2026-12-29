@@ -10,7 +10,7 @@ $msix = "Pyxelplot_${version}_x64.msix"
 & "$sdk\makeappx.exe" pack /d msix/stage /p $msix /o
 if ($LASTEXITCODE -ne 0) { throw "Packaging failed" }
 
-$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=Pyxelplot" -KeyUsage DigitalSignature -CertStoreLocation Cert:\CurrentUser\My -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}")
+$cert = New-SelfSignedCertificate -Type Custom -Subject "CN=CEA828F9-4D72-4373-AB84-813D9FD0A479" -KeyUsage DigitalSignature -CertStoreLocation Cert:\CurrentUser\My -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.3", "2.5.29.19={text}")
 Export-Certificate -Cert $cert -FilePath Pyxelplot.cer | Out-Null
 & "$sdk\signtool.exe" sign /fd SHA256 /sha1 $cert.Thumbprint $msix
 if ($LASTEXITCODE -ne 0) { throw "Signing failed" }
